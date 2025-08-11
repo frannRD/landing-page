@@ -1,0 +1,135 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      width: 100%;
+    }
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background-color: #0a0a0a;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(0,0,0,0.8);
+      z-index: 999;
+    }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-size: 1rem;
+    }
+    .hero {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .hero h1 {
+      font-size: 4rem;
+      letter-spacing: 0.2rem;
+    }
+    .productos {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+      padding: 5rem 2rem;
+      background-color: #111;
+    }
+    .producto {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: 600px;
+    }
+    .producto img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+    }
+    footer {
+      background-color: #000;
+      color: #888;
+      padding: 2rem;
+      text-align: center;
+    }
+    
+ .nuevocliente {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nuevocliente input {
+  padding: 0.5rem;
+  border: none;
+  margin-top: 1rem;
+  width: 250px;
+  text-align: center;
+  height: 8vh;
+}
+
+  .temporizador {
+      font-size: 1.5rem;
+      background-color: #222;
+      padding: 1rem 2rem;
+      border-radius: 10px;
+      margin-top: 2rem;
+      text-align: center;
+    }
+    .faq-section {
+      padding: 5rem 2rem;
+      background-color: #0d0d0d;
+    }
+    .faq-section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+    .faq {
+      max-width: 800px;
+      margin: 0 auto 2rem;
+      background-color: #1a1a1a;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+    .faq h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+    .faq p {
+      font-size: 1rem;
+      color: #ccc;
+    }
+
+    .btn {
+      background-color: #4bb830;
+      color: #fff;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .banner {
+      width: 100%;
+      height: auto;
+      margin-top: 80px;
+    }
+    

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INFINITE MACHINE</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <header>
+    <div><strong>INFINITE MACHINE</strong></div>
+    <nav>
+      <a href="#productos">Productos</a>
+      <a href="#nuevocliente">nuevo cliente</a>
+      <a href="#footer">Contacto</a>
+    </nav>
+  </header> 
+  
+   <section class="titulo">
+    <h1>INFINITE MACHINE</h1>
+  </section> 
+ <picture>
+    <source media="(max-width: 600px)" srcset="bannermovil.png">
+    <img  class="Banner" src="bannerrande.png" alt="Banner Principal">
+
+</picture>
+ <section id="products" class="products">
+    <div class="temporizador">
+      <p>La oferta termina en:</p>
+      <div id="timer">00d : 00h : 00m : 00s</div>
+   <section id="productos" class="productos">
+    <div class="producto">
+      <img src="p1.jpg" alt="Modelo P1">
+      <h2>P1</h2>
+      <p>El modelo más robusto, con tecnología de punta y autonomía extendida.</p>
+    </div>
+    <div class="producto">
+      <img src="olto.jpg" alt="Modelo OLTO">
+      <h2>OLTO</h2>
+      <p>Liviano y ágil, diseñado para la movilidad urbana diaria.</p>
+    </div>
+  </section>  
+  <section id="nuevocliente" class="products">
+    <h2>Suscribite para recibir novedades</h2>
+    <div class="nuevocliente">
+      <input type="email" placeholder="Tu correo electrónico">
+      <input type="submit" value="Suscribirme" class="btn">
+    </div>
+  </section> 
+  </section>  <section id="faq" class="faq-section">
+    <h2>Preguntas Frecuentes (FAQs)</h2>
+    <div class="faq">
+      <h3>¿Cuánto tarda el envío?</h3>
+      <p>El envío puede demorar entre 5 y 10 días hábiles dependiendo de tu ubicación.</p>
+    </div>
+    <div class="faq">
+      <h3>¿Qué métodos de pago aceptan?</h3>
+      <p>Aceptamos tarjetas de crédito, débito, transferencias bancarias y pagos digitales como MercadoPago.</p>
+    </div>
+    <div class="faq">
+      <h3>¿Ofrecen garantía?</h3>
+      <p>Sí, todos nuestros productos tienen una garantía de 12 meses contra fallas de fábrica.</p>
+    </div>
+    <div class="faq">
+      <h3>¿Puedo probar el producto antes de comprar?</h3>
+      <p>Claro, podés agendar una prueba de manejo desde nuestra sección “Test Ride”.</p>
+    </div>
+  </section> 
+   <script>
+    const temporizador = new Date("2025-09-10T00:00:00").getTime();
+
+    const timerElement = document.getElementById("timer");
+
+    const tempnuevo = () => {
+      const now = new Date().getTime();
+      const distance = temporizador - now;
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      timerElement.textContent =
+        `${days}d : ${hours.toString().padStart(2, '0')}h : ${minutes.toString().padStart(2, '0')}m : ${seconds.toString().padStart(2, '0')}s`;
+
+      if (distance < 0) {
+        timerElement.textContent = "¡La oferta ha terminado!";
+      }
+    };
+
+    tempnuevo();
+    setInterval(tempnuevo, 1000);
+  </script> 
+  <footer id="footer">
+    <p>2025 derechos de autor .</p>
+    <p>Hecho por franco rivera y franco delsabio.</p>
+  </footer>
+</body>
+</html>
